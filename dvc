@@ -1,0 +1,37 @@
+"""
+отображение единовременно 25 строк.
+файл размером не более 1 МБ.
+"""
+text = "Привет, мир! Что нового? Как дела?Привет, мир! Что нового? Как дела?Привет, мир! Что нового? Как дела?Привет, мир! Что нового? Как дела?Привет, мир! Что нового? Как дела?"
+text2 = "Привет, мир! Как дела? Что нового?Привет, мир! Как дела? Что нового?Привет, мир! Как дела? Что нового?Привет, мир! Как дела? Что нового?Привет, мир! Как дела? Что нового?"
+
+text_leght   = len(text2)
+text_words   = len(text2.split(" "))
+text_lines_req = text_leght // 100+1
+print(text_leght, text_words, text_lines_req)
+
+for i in range(text_lines_req):
+    slicer_a = 0
+    slicer_b = 100
+    s = str(i) + "." + text2[slicer_a: slicer_b]
+    slicer_a += 100
+    slicer_b += 100
+    print(s)
+
+slicker_a = 0
+slicker_b = 100
+def replace_symb(s: symb1 : str, symb2: str):
+    return s.replace(sumb1, symb2)
+def find_symb(s: symb: str):
+    returm s.find(symb)
+def count_symb(s: symb: str):
+    returm s.count(symb)
+def index_symb(s: symb: str):
+    returm s.index(symb)
+def split_symb(s: symb: str):
+    returm s.split(symb) 
+print(replace_symb(text2, " "))
+print(find_symb(text2, " "))
+print(count_symb(text2, " "))
+print(index_symb(text2, " "))
+print(split_symb(text2, " "))
